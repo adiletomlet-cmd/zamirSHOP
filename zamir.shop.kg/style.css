@@ -1,0 +1,193 @@
+
+/* Настройки фона всей страницы */
+body {
+    background-color: #f0f8ff; /* Нежно-голубой фон */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Название магазина */
+.shop-title {
+    color: #ffb6c1; /* Нежно-розовый цвет */
+    font-size: 3rem;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Контейнер для кнопок */
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Расстояние между кнопками */
+}
+
+/* Сами кнопки */
+.menu-button {
+    background-color: white;
+    color: #555;
+    padding: 20px 50px;
+    text-decoration: none;
+    border-radius: 15px; /* Гладкие углы */
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 5px 0 #ffb6c1; /* Розовая "тень", создающая объем */
+    transition: all 0.2s; /* Плавность */
+}
+
+/* Эффект при наведении */
+.menu-button:hover {
+    background-color: #fffafa;
+    transform: translateY(2px); /* Кнопка чуть опускается */
+    box-shadow: 0 3px 0 #ffb6c1;
+}
+
+/* Эффект при нажатии */
+.menu-button:active {
+    transform: translateY(5px); /* Кнопка "вдавливается" */
+    box-shadow: 0 0 0 #ffb6c1;
+}
+.product-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px); /* Эффект матового стекла */
+    border: 2px solid #ffffff; /* Белая рамка делает её чище */
+    border-radius: 30px; /* Еще более круглые углы */
+    padding: 25px;
+    width: 260px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.03);
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #ff99aa; /* Яркий розовый для цены */
+    margin: 10px 0;
+}
+
+.photo-placeholder {
+    background: linear-gradient(45deg, #e0f2ff, #ffe4e1);
+    border: none;
+    color: #a5a5a5;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+/* Стили для страницы поддержки */
+.support-container {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f0f8ff;
+    min-height: 100vh;
+}
+
+.contact-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.contact-card {
+    background: white;
+    text-decoration: none;
+    color: #333;
+    padding: 20px;
+    width: 280px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.contact-card:hover {
+    transform: scale(1.05);
+    border-color: #ffb6c1;
+}
+
+.contact-card .icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.contact-card h3 {
+    margin: 5px 0;
+    color: #ff99aa;
+}
+
+/* Цвет для разных типов связи */
+.phone:hover { box-shadow: 0 5px 15px rgba(173, 216, 230, 0.5); }
+.whatsapp:hover { box-shadow: 0 5px 15px rgba(37, 211, 102, 0.2); }
+
+
+/* Финальный стиль регистрации */
+.new-reg-page {
+    background-color: #ffffff !important; /* Чисто белый фон коробочки */
+    max-width: 350px;           /* Ограничиваем ширину */
+    margin: 40px auto;          /* Центрируем на странице */
+    padding: 30px;              /* Отступы внутри */
+    border-radius: 25px;        /* Сильно закругленные углы */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); /* Очень мягкая тень */
+    text-align: center;
+    border: 1px solid #f0f0f0;  /* Почти заметная рамка */
+}
+
+.new-reg-page h2 {
+    color: #ff99aa;             /* Наш фирменный розовый */
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;           /* Текст "Ваше имя" слева */
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #f8f9fa;  /* Светлая рамка поля */
+    border-radius: 12px;
+    background-color: #fdfdff;
+    box-sizing: border-box;     /* Чтобы поле не вылезало за края */
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #ffb6c1;      /* Подсветка при нажатии */
+    background-color: #fff;
+}
+
+.submit-button {
+    background-color: #ffb6c1;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #ff99aa;
+    transform: translateY(-2px); /* Легкий прыжок кнопки */
+}
